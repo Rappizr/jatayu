@@ -35,7 +35,7 @@
                             <div class="sb-sidenav-menu-heading">Core</div>
                             <a class="nav-link" href="?">
                                 <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
-                                Dashboard
+                                Dashboard 1
                             </a>
                             <div class="sb-sidenav-menu-heading">Navigasi</div>
                             <?php
